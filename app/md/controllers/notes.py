@@ -35,6 +35,7 @@ class NotesView(Resource):
         existing_note= Notes.query.filter_by(user_id=g.user_id, id=note_id).first()
 
         note=request.get_json()
+        print("hello")
 
         existing_note.data=note["data"]
 
